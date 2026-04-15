@@ -1,0 +1,143 @@
+body {
+    background-color: #F8FAFC;
+    box-sizing: border-box;
+    padding: 30px;
+    max-width: 170vb;
+    font-family: "Montserrat", sans-serif;
+    margin: auto;
+}
+
+/* Header Start */
+.header {
+    display:flex;
+    gap: 30px;
+}
+
+.box {
+    background-color: white;
+    border-radius: 15px;
+    padding: 15px;
+    width: 100%;
+    margin: 20px 0px 20px 0px;
+    box-shadow: 0px 4px 20px 0px rgba(0, 0, 0, 0.10);
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    align-items: flex-end;
+}
+
+.content span {
+    font-weight: 300;
+}
+
+.percentage {
+    background: #e7ffe7;
+    color: green;
+    border-radius: 8px;
+    padding: 5px;
+    font-weight: bold;
+}
+
+.content i {
+    font-size: 30px;
+    background-color: rgb(224, 224, 255);
+    border-radius: 50%;
+    padding: 15px;
+}
+/* Header End */
+/* Body Start */
+.body-container {
+    border: 1px solid rgb(167, 167, 167);
+    border-radius: 20px;
+}
+
+.search-container {
+    position: relative;
+    width: 100%;
+}
+
+input {
+    width: 100%;
+    height: 60px;
+    border-radius: 20px 20px 0px 0px;
+    border: none;
+    padding-left: 40px;
+    background-color: #ffffff;
+}
+
+.search-container i {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #888;
+}
+
+table {
+    width: 100%;
+    text-align: left;
+    border-collapse: collapse;
+}
+
+table th {
+    border-bottom: 1px solid #E5E8EB;
+    border-top: 1px solid #E5E8EB;
+    padding: 20px;
+    background-color: #fcfcfd;
+    color: #696D73;
+}
+
+table td {
+    border-bottom: 1px solid #E5E8EB;
+    border-collapse: initial;
+    background-color: #ffffff;
+    padding: 20px;
+    color: #696D73;
+}
+/* Body End */
+/* Footer Start */
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    color: #696D73;
+}
+
+.bottom-left p {
+    color: #696d7385;
+    font-weight: 600;
+}
+
+.bottom-right p span {
+    border: 1px solid #E5E8EB;
+    border-radius: 10px;
+    padding: 6px;
+    color: #262626;
+}
+
+.bottom-left {
+    word-spacing: 30px;
+}
+
+
+.bottom-left .active {
+    color: black;
+    border: 1px solid #E5E8EB;
+    border-radius: 10px;
+    padding: 8px;
+    display: inline-block;
+    height: 15px;
+    width: 15px;
+    text-align: center;
+}
+
+.dif-color {
+    color: black;
+}
+
+/* Footer End */
